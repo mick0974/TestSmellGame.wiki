@@ -11,11 +11,14 @@ Ciascun gruppo è associato ad una precisa directory, la cui lista è riportata 
 
 ## Esercizi di refactoring
 Ogni esercizio di refactoring si compone di 3 file:
-- `{nomeFile}.java`: file contente la classe Java dell'esercizio;
-- `{nomeFile}Test.java`: file contenente la classe di test dell'esercizio;
-- `{nomeFile}Config.json`: file di configurazione dell'esercizio.
+- `{nomeFile1}.java`: file contente la classe Java dell'esercizio;
+- `{nomeFile2}Test.java`: file contenente la classe di test dell'esercizio;
+- `{nomeFile3}Config.json`: file di configurazione dell'esercizio.
 
-I 3 file devono essere raggruppati all'interno della stessa directory. Non è necessario che `{nomeFile}` sia identico per entrambi, come non è necessario che la directory che li contiene abbia nome `{nomeFile}`, ma è consigliato seguire questo approccio. 
+I 3 file devono essere raggruppati all'interno della stessa directory. Non vi è alcun vincolo su come nominare i file e la cartella che li contiene; è consigliato che:
+- `{nomeFile1}` corrisponda al nome della classe Java che contiene;
+- `{nomeFile2}Test` corrisponda al nome della classe Java di test che contiene;
+- `{nomeFile1}` e `{nomeFile2}` corrispondano. 
 
 Il file di configurazione deve essere strutturato come segue:
 ```json
@@ -39,7 +42,7 @@ Il file di configurazione deve essere strutturato come segue:
 
 dove:
 - `exerciseId` rappresenta l'identificativo dell'esercizio. Questo deve essere unico all'interno della directory `ExerciseDB/RefactoringGame/`;
-- `class_name` rappresenta il nome della classe Java oggetto dell'esercizio e deve essere identica al nome della classe riportata nel file `{nomeFile}.java`;
+- `class_name` rappresenta il nome della classe Java oggetto dell'esercizio e deve essere identica al nome della classe riportata nel file `{nomeFile1}.java`;
 - `refactoring_game_configuration` contiene la configurazione dell'esercizio;
 - `dependencies` rappresenta le dipendenze necessarie al Compiler Service per compilare l'esercizio;
 - `refactoring_limit` rappresenta il limite di copertura del codice;
@@ -52,7 +55,7 @@ dove:
 Ogni esercizio di check-game si compone di 1 solo file:
 - `{nomeFile}Config.json`: file di configurazione dell'esercizio.
 
-Non è richiesto che il file di configurazione sia posizionato in una sottodirecotry di `ExerciseDB/CheckSmellGame/`, come non è richiesto che questa abbia nome `{nomeFile}`. Rimane comunque consigliato creare una settodirectory `{nomeFile}` con al suo interno `{nomeFile}Config.json`.
+Non è richiesto che il file di configurazione sia posizionato in una sottodirectory di `ExerciseDB/CheckSmellGame/`, come non è richiesto che questa abbia nome `{nomeFile}`. Rimane comunque consigliato creare una settodirectory `{nomeFile}` con al suo interno `{nomeFile}Config.json`.
 
 Il file di configurazione deve essere strutturato come segue:
 ```json
@@ -92,7 +95,7 @@ dove:
 Ogni pagina educativa (il suo contenuto) si compone di 1 solo file:
 - `{nomeFile}Config.json`: file di contenuto della pagina educativa.
 
-Non è richiesto che il file di contenuto sia posizionato in una sottodirecotry di `ExerciseDB/LearningContent/`, come non è richiesto che questa abbia nome `{nomeFile}`. Rimane comunque consigliato creare una settodirectory `{nomeFile}` con al suo interno `{nomeFile}Config.json`.
+Non è richiesto che il file di contenuto sia posizionato in una sottodirectory di `ExerciseDB/LearningContent/`, come non è richiesto che questa abbia nome `{nomeFile}`. Rimane comunque consigliato creare una settodirectory `{nomeFile}` con al suo interno `{nomeFile}Config.json`.
 
 Il file di configurazione deve essere strutturato come segue:
 ```json
@@ -114,7 +117,7 @@ dove:
 Ogni assignment si compone di 1 solo file:
 - `{nomeFile}.json`: file di configurazione dell'assignment.
 
-Non è richiesto che il file di contenuto sia posizionato in una sottodirecotry di `/usr/src/app/assets/assignments/`, come non è richiesto che questa abbia nome `{nomeFile}`. Per continuità con la versione precedente, è consigliabile posizioneare il file all'interno del percorso `/usr/src/app/assets/assignments/` senza usare sottodirectory.
+Non è richiesto che il file di contenuto sia posizionato in una sottodirectory di `/usr/src/app/assets/assignments/`, come non è richiesto che questa abbia nome `{nomeFile}`. Per continuità con la versione precedente, è consigliabile posizioneare il file all'interno del percorso `/usr/src/app/assets/assignments/` senza usare sottodirectory.
 
 Il file di configurazione deve essere strutturato come segue:
 ```json
@@ -125,14 +128,14 @@ Il file di configurazione deve essere strutturato come segue:
     {
       "name": string,
       "exerciseId": string,
-      "startTime": "00:00",
-      "startDate": "2024-12-10",
-      "endTime": "17:45",
-      "endDate": "2025-12-30",
-      "submitted": false
+      "startTime": string,
+      "startDate": string,
+      "endTime": string,
+      "endDate": string,
+      "submitted": boolean
     }
   ],
-  "type": "competitivo"
+  "type": ["competitivo", "collaborativo"]
 }
 ```
 
@@ -152,7 +155,7 @@ dove:
 Ogni missione si compone di 1 solo file:
 - `{nomeFile}.json`: file di configurazione della missione.
 
-Non è richiesto che il file di contenuto sia posizionato in una sottodirecotry di `/usr/src/app/assets/missions/`, come non è richiesto che questa abbia nome `{nomeFile}`. Per continuità con la versione precedente, è consigliabile posizioneare il file all'interno del percorso `/usr/src/app/assets/missions/` senza usare sottodirectory.
+Non è richiesto che il file di contenuto sia posizionato in una sottodirectory di `/usr/src/app/assets/missions/`, come non è richiesto che questa abbia nome `{nomeFile}`. Per continuità con la versione precedente, è consigliabile posizioneare il file all'interno del percorso `/usr/src/app/assets/missions/` senza usare sottodirectory.
 
 Il file di configurazione deve essere strutturato come segue:
 ```json
