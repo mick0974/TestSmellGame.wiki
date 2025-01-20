@@ -8,7 +8,7 @@ Il completamento, con successo, di un esercizio di gioco libero permette all'ute
 Il completamento con successo di una missione permetterà all'utente di sbloccare il relativo badge associato.
 
 ## Calcolo dei punteggi
-Un esercizio di refactoring è considerato come completato con successo se il numero di test smell rimanenti nella classe di test è minore o uguale al numero di smell consentiti (proprietà `smells_allowed`). Il punteggio assegnato alla soluzione è calcolato come segue:
+Un esercizio di refactoring è considerato come completato con successo se il numero di test smell rimanenti nella classe di test è minore o uguale al numero di smell consentiti (proprietà `smells_allowed`) e la code coverage del test rifattorizzato è pari a quella del test originale (meno un possibile scarto pari alla proprietà `refactoring_limit` specificata nel file di configurazione). Il punteggio assegnato alla soluzione è calcolato come segue:
 
 $$ Punteggio = smell\\_ammessi - smell\\_rimasti $$
 
