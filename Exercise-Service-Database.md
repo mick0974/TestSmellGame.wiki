@@ -45,10 +45,11 @@ dove:
 - `class_name` rappresenta il nome della classe Java oggetto dell'esercizio e deve essere identica al nome della classe riportata nel file `{nomeFile1}.java`;
 - `refactoring_game_configuration` contiene la configurazione dell'esercizio;
 - `dependencies` rappresenta le dipendenze necessarie al Compiler Service per compilare l'esercizio;
-- `refactoring_limit` rappresenta il limite di copertura del codice;
+- `refactoring_limit` rappresenta la riduzione massima della code coverage accettata nel refactoring del codice di test;
 - `smells_allowed` rappresenta il numero massimo di smell ancora presenti nel codice accettabili per considerare superato l'esercizio;
- - `level` rappresenta il livello minimo che l'accout dell'utente deve possedere per poter affrontare l'esercizio;
- - `ignored_smells` rappresenta gli smell ignorati.
+- `level` rappresenta il livello minimo che l'accout dell'utente deve possedere per poter affrontare l'esercizio;
+- `ignored_smells` rappresenta gli smell ignorati;
+- `auto_valutative` indica se l'utente può visualizzare (`false`) o meno (`true`) le soluzioni dell'esercizio caricate dagli altri utenti sulla leaderboard.
 
 ## Esercizi di check-game
 
