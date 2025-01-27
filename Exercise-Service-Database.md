@@ -189,7 +189,7 @@ dove:
 - `id` rappresenta l'identificativo del file associato al passo. Deve quindi corrispondere all'`exerciseId` di un esercizio in `ExerciseDB/RefactoringGame/`, all'`exerciseId` di un esercizione in `ExerciseDB/ChechSmellGame/` o al campo `learningId` di un file in `ExerciseDB/LearningContent/`, in base al valore associato a `type`; 
 
 ## ToolConfig
-Il file toolConfig.json rappresetna il file di configurazione per il levelling dell'utente e per impostazioni più generiche degli esercizi. Deve essere strutturato come segue:
+Il file toolConfig.json rappresenta il file di configurazione per il tool, relativo alle impostazioni per il levelling dell'utente e le impostazioni più generiche degli esercizi. Deve essere strutturato come segue:
 ```json
 {
   "expValues": [number],
